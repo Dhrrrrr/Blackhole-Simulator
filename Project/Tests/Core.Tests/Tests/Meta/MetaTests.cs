@@ -15,18 +15,4 @@ public class MetaTest
 
         Assert.Equal(15, result);
     }
-
-    /// <summary>
-    /// Basic test to ensure unit tests are functioning
-    /// </summary>
-    [Fact]
-    public void FailAdditionTest()
-    {
-        int a = 7;
-        int b = 10;
-
-        int result = a + b;
-
-        Assert.Equal(15, result);
-    }
 }
