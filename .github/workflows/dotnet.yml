@@ -1,0 +1,24 @@
+name: .NET CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Build application
+        run: dotnet build Project/BlackholeProject.csproj --configuration Release
+
+      - name: Run unit tests
+        run: dotnet test Project/Tests/Core.Tests/Core.Tests.csproj --configuration Release

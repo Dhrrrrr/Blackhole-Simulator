@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Core.Tests/Core.Tests.csproj" />
+  </Folder>
+  <Project Path="BlackholeProject.csproj" />
+</Solution>
