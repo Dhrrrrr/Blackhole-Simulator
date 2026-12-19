@@ -1,6 +1,6 @@
 ﻿using Brutal.Numerics;
 
-namespace Core
+namespace BlackholeProject.Core.ProjectLoader
 {
     public static class Loader
     {

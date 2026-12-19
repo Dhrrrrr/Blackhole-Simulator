@@ -1,5 +1,5 @@
 ﻿namespace Core.Tests;
-using Core;
+using BlackholeProject.Core.ProjectLoader;
 
 public class LoadingTests
 {
