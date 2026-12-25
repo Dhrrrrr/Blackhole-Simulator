@@ -4,6 +4,8 @@ using BlackholeProject.Utilities.Output;
 using BlackholeProject.Stages.Stage1;
 using System.IO;
 using System.Linq;
+using Microsoft.Extensions.Configuration;
+using BlackholeProject.Core.Simulation;
 
 
 namespace BlackholeProject.Core.ProjectLoader
@@ -14,11 +16,17 @@ namespace BlackholeProject.Core.ProjectLoader
     /// </summary>
     public static class Loader
     {
+        private static String stageNum;
+        private static String configName;
+        private static String outputName;
+        private static Type[] experimentStages = new Type[] 
+        { 
+            typeof(Stage1), 
+        };
+
+
         static void Main(string[] args)
         { 
-            String stageNum;
-            String configName;
-            String outputName;
 
             // Get the stage number
             Console.WriteLine("Welcome to the Blackhole project");
@@ -34,12 +42,33 @@ namespace BlackholeProject.Core.ProjectLoader
             {
                 files += name + " ";
             }
-        
+
+            System.Console.WriteLine();
             Console.WriteLine("Put in the name of an existing config");
             System.Console.WriteLine(files);
-            stageNum = GetInputLimited(configFiles, "File does not exist");
+            System.Console.WriteLine();
+            configName = GetInputLimited(configFiles, "File does not exist");
 
             // Set output name
+            System.Console.WriteLine();
+            System.Console.WriteLine("Choose a name for your output file (Will be outputted in .csv format)");
+            System.Console.WriteLine();
+            outputName = Console.ReadLine();
+
+            // Set up stage
+            System.Console.Clear();
+            LoadProject();
+        }
+
+        /// <summary>
+        /// This method will create the project and run it
+        /// </summary>
+        public static void LoadProject()
+        {
+            // Generate stage and run it 
+            int stageNumber = Convert.ToInt32(stageNum);
+
+            Experiment stage = (Experiment) Activator.CreateInstance(experimentStages[stageNumber]);
         }
 
         /// Gets an input with limited value types assigned
