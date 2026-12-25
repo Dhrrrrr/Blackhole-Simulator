@@ -8,5 +8,23 @@ namespace BlackholeProject.Stages.Stage1
         {
             
         }
+
+        /// <inheritdoc/>
+        public override void SetupSimulation()
+        {
+            System.Console.WriteLine("Simulation being set up!");
+        }
+
+        /// <inheritdoc/>
+        public override void RunSimulation()
+        {
+            
+        }
+
+        /// <inheritdoc/>
+        public override void EndSimulation()
+        {
+            
+        }
     }
 }

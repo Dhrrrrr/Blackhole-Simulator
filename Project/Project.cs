@@ -1,6 +1,4 @@
 ﻿using Brutal.Numerics;
-using BlackholeProject.Utilities.Config;
-using BlackholeProject.Utilities.Output;
 using BlackholeProject.Stages.Stage1;
 using System.IO;
 using System.Linq;
