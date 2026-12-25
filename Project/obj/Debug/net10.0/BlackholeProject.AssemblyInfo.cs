@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlackholeProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6accaeed9b7428c386f8235b17ef3f1754412315")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2314488240f06feb4332a7316d43c48ecc1df102")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlackholeProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlackholeProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

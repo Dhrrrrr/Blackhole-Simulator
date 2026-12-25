@@ -66,7 +66,7 @@ namespace BlackholeProject.Core.ProjectLoader
             // Generate stage and run it 
             int stageNumber = Convert.ToInt32(stageNum) - 1;
 
-            Experiment stage = (Experiment) Activator.CreateInstance(experimentStages[stageNumber], configName, outputName);
+            Experiment stage = (Experiment) Activator.CreateInstance(experimentStages[stageNumber], configName, outputName, stageNum);
         }
 
         /// Gets an input with limited value types assigned

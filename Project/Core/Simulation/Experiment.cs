@@ -13,8 +13,13 @@ namespace BlackholeProject.Core.Simulation
         /// </summary>
         /// <param name="configName">Name of the config to be loaded</param>
         /// <param name="outputName">Name of the output to be loaded</param>
-        public Experiment(String configName, String outputName)
+        public Experiment(String configName, String outputName, String experimentNumber)
         {
+            // Create the config loader
+            String localPath = "./Stage" + experimentNumber + "/LocalConfig/" + configName;
+            configLoader = new ConfigLoader(localPath);
+
+            // Run the simulation
             SetupSimulation();
             RunSimulation();
             EndSimulation();

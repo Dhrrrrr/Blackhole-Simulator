@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "N3LzqaAEY+g=",
+  "dgSpecHash": "aU+oK1EX40A=",
   "success": true,
   "projectFilePath": "/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/BlackholeProject.csproj",
   "expectedPackageFiles": [
@@ -13,11 +13,16 @@
     "/home/djamieson/.nuget/packages/ahwoo.brutal.numerics/2026.10.2/ahwoo.brutal.numerics.2026.10.2.nupkg.sha512",
     "/home/djamieson/.nuget/packages/ahwoo.brutal.strings/2026.10.2/ahwoo.brutal.strings.2026.10.2.nupkg.sha512",
     "/home/djamieson/.nuget/packages/communitytoolkit.highperformance/8.4.2/communitytoolkit.highperformance.8.4.2.nupkg.sha512",
-    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration/10.0.0/microsoft.extensions.configuration.10.0.0.nupkg.sha512",
-    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.0/microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",
-    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration.binder/10.0.0/microsoft.extensions.configuration.binder.10.0.0.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration/11.0.1/microsoft.extensions.configuration.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration.abstractions/11.0.1/microsoft.extensions.configuration.abstractions.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration.binder/11.0.1/microsoft.extensions.configuration.binder.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration.fileextensions/11.0.1/microsoft.extensions.configuration.fileextensions.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.configuration.json/11.0.1/microsoft.extensions.configuration.json.11.0.1.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.0/microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.fileproviders.abstractions/11.0.1/microsoft.extensions.fileproviders.abstractions.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.fileproviders.physical/11.0.1/microsoft.extensions.fileproviders.physical.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/microsoft.extensions.filesystemglobbing/11.0.1/microsoft.extensions.filesystemglobbing.11.0.1.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.logging/10.0.0/microsoft.extensions.logging.10.0.0.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.0/microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.logging.configuration/10.0.0/microsoft.extensions.logging.configuration.10.0.0.nupkg.sha512",
@@ -25,7 +30,10 @@
     "/home/djamieson/.nuget/packages/microsoft.extensions.objectpool/11.0.0-preview.5.26302.115/microsoft.extensions.objectpool.11.0.0-preview.5.26302.115.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.options/10.0.0/microsoft.extensions.options.10.0.0.nupkg.sha512",
     "/home/djamieson/.nuget/packages/microsoft.extensions.options.configurationextensions/10.0.0/microsoft.extensions.options.configurationextensions.10.0.0.nupkg.sha512",
-    "/home/djamieson/.nuget/packages/microsoft.extensions.primitives/10.0.0/microsoft.extensions.primitives.10.0.0.nupkg.sha512"
+    "/home/djamieson/.nuget/packages/microsoft.extensions.primitives/11.0.1/microsoft.extensions.primitives.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/system.io.pipelines/11.0.1/system.io.pipelines.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/system.text.encodings.web/11.0.1/system.text.encodings.web.11.0.1.nupkg.sha512",
+    "/home/djamieson/.nuget/packages/system.text.json/11.0.1/system.text.json.11.0.1.nupkg.sha512"
   ],
   "logs": []
 }

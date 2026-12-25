@@ -53,6 +53,14 @@
             "Ahwoo.BRUTAL.Glfw": {
               "target": "Package",
               "version": "[2026.10.5, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[11.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[11.0.1, )"
             }
           },
           "imports": [
