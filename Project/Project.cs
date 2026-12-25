@@ -27,10 +27,19 @@ namespace BlackholeProject.Core.ProjectLoader
 
             // Get the config name
             String configPath = "./Stage" + stageNum + "/LocalConfig/";
+            String files = "Current Files: ";
             String[] configFiles = GetFilesInFolder(configPath, "Failed to locate config file");;
+
+            foreach (var name in configFiles)
+            {
+                files += name + " ";
+            }
         
-            Console.WriteLine("Put in the name of a config");
+            Console.WriteLine("Put in the name of an existing config");
+            System.Console.WriteLine(files);
             stageNum = GetInputLimited(configFiles, "File does not exist");
+
+            // Set output name
         }
 
         /// Gets an input with limited value types assigned
