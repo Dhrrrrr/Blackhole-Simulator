@@ -50,12 +50,6 @@ namespace BlackholeProject.Utilities.Config
         /// </summary>
         private void LoadConfigs(String path)
         {
-            // Throw exception if files doesn't exist
-            if (!File.Exists(path))
-            {
-                throw new FileNotFoundException($"Configuration file could not be found: {path}");
-            } 
-
             // Check its valid object
             JsonNode? node = JsonNode.Parse(File.ReadAllText(path));
 

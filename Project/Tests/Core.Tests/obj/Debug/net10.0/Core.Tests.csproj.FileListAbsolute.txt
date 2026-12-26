@@ -129,3 +129,12 @@
 /home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/obj/Debug/net10.0/Core.Tests.pdb
 /home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/obj/Debug/net10.0/Core.Tests.genruntimeconfig.cache
 /home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/obj/Debug/net10.0/ref/Core.Tests.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/Microsoft.Extensions.Configuration.Json.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/Microsoft.Extensions.FileProviders.Physical.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/Microsoft.Extensions.FileSystemGlobbing.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/System.IO.Pipelines.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/System.Text.Encodings.Web.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/System.Text.Json.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/runtimes/browser/lib/net10.0/System.Text.Encodings.Web.dll
