@@ -4,7 +4,7 @@ namespace BlackholeProject.Utilities.Output
     {
         private StreamWriter writer;
         private List<String> data;
-        private String outputName;
+        private String outputPath;
         private String path;
 
         /// <summary>
@@ -12,10 +12,9 @@ namespace BlackholeProject.Utilities.Output
         /// </summary>
         /// <param name="fileName">Name of the file to be created</param>
         /// <param name="stageNum">Number of the stage thats being run</param>
-        public OutputManager(String fileName, String stageNum)
+        public OutputManager(String filePath)
         {
-            path = "./Stage" + stageNum + "/Output/";
-            string outputName = fileName;
+            string outputPath = filePath;
             data = new List<string>();
         }
 

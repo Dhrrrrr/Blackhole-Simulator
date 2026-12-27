@@ -16,13 +16,12 @@ namespace BlackholeProject.Core.Simulation
         public Experiment(String configName, String outputName, String experimentNumber)
         {
             // Create the config loader
-            String localPath = "./Stage" + experimentNumber + "/LocalConfig/" + configName;
-            configLoader = new ConfigLoader(localPath);
+            String configPath = "./Stage" + experimentNumber + "/LocalConfig/" + configName;
+            configLoader = new ConfigLoader(configPath);
 
-            // Run the simulation
-            SetupSimulation();
-            RunSimulation();
-            EndSimulation();
+            // Create output manager
+            String outputPath = "./Stage" + experimentNumber + "/Output/" + outputName + ".csv";
+            outputManager = new OutputManager(outputPath);
         }
 
         /// <summary>
