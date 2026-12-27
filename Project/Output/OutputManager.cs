@@ -2,10 +2,8 @@ namespace BlackholeProject.Utilities.Output
 {
     public class OutputManager
     {
-        private StreamWriter writer;
         private List<String> data;
         private String outputPath;
-        private String path;
 
         /// <summary>
         /// The ouput manager handles taking inputs from the experiment and pushing them into a .csv for output at the end.
@@ -14,7 +12,7 @@ namespace BlackholeProject.Utilities.Output
         /// <param name="stageNum">Number of the stage thats being run</param>
         public OutputManager(String filePath)
         {
-            string outputPath = filePath;
+            outputPath = filePath;
             data = new List<string>();
         }
 
@@ -32,7 +30,16 @@ namespace BlackholeProject.Utilities.Output
         /// </summary>
         public void OutputToCSV()
         {
-            
+            try
+            {
+                // Write out all the data to output path                
+                File.WriteAllLines(outputPath, data);
+            }
+            catch (System.Exception)
+            {
+                System.Console.Error.WriteLine("Failed to write to csv");
+                throw;
+            }
         }
         
     }
