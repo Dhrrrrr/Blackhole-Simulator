@@ -1,7 +1,7 @@
 ﻿namespace Core.Tests;
 using BlackholeProject.Core.ProjectLoader;
 
-public class LoadingTests
+public class LoadingTests : IDisposable
 {
     private readonly TextReader _originalIn;
     private readonly TextWriter _originalOut;

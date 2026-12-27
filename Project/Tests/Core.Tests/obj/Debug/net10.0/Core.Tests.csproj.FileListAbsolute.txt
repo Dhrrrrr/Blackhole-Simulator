@@ -138,3 +138,4 @@
 /home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/System.Text.Encodings.Web.dll
 /home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/System.Text.Json.dll
 /home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/runtimes/browser/lib/net10.0/System.Text.Encodings.Web.dll
+/home/djamieson/Documents/!UNI/!Internship/Project/Blackhole-Simulator/Project/Tests/Core.Tests/bin/Debug/net10.0/Config/Config.json
