@@ -1,6 +1,6 @@
 namespace BlackholeProject.Core.Physics
 {
-    public abstract class SimulationController
+    public abstract class PhysicsEngine
     {
         
     }
